@@ -1,0 +1,74 @@
+---
+title: "How to Navigate and Use the Awesome macOS List"
+description: "Learn how to navigate the Awesome macOS list, read app badges, evaluate tools before installing, and contribute a new entry to the collection."
+---
+
+Awesome macOS is organized to help you find the right tool quickly. Each page focuses on a single category — productivity, security, developer tools, and so on — and each entry follows a consistent format: app name linking to the product page, a short description, and optional badges indicating open-source status or whether the app is free. This page explains how to get the most out of the list.
+
+## Understanding the badge system
+
+Every listing may include up to two badges that appear after the app description:
+
+- **Open-source icon** — clicking this icon takes you directly to the app's source code repository. This means you can inspect the code, report bugs upstream, or fork and modify the project yourself.
+- **Freeware icon** — the app is free of charge. This does not necessarily mean open-source; a free app may still be closed-source.
+
+When neither badge appears, the app is proprietary and paid. These apps are still included when they represent the best available option in their category.
+
+<AccordionGroup>
+  <Accordion title="What does the open-source icon mean?">
+    The open-source icon (shown as a small symbol next to an app name) means the application's source code is publicly available. The icon itself is a link — clicking it takes you to the repository, typically on GitHub. Open-source apps can be audited for privacy, compiled from source, and contributed to.
+  </Accordion>
+  <Accordion title="Are all apps on the list free?">
+    No. Apps marked with the freeware icon are free to use. Apps without this badge may be paid or freemium. The list includes paid apps when they are widely regarded as the best tool for a particular job — for example, Kaleidoscope for diffing or Tower for Git.
+  </Accordion>
+  <Accordion title="Can an app be both open-source and paid?">
+    Yes. Some apps on the list have public source code but charge for compiled binaries or certain features. The open-source icon only indicates that source code is available, not that the app is free of charge.
+  </Accordion>
+  <Accordion title="What is the difference between 'Command Line Utilities' and 'macOS Utilities'?">
+    Command Line Utilities covers standalone CLI tools you install and run in a terminal — things like `m-cli`, `mas`, and the Awesome macOS Command Line reference. macOS Utilities covers built-in macOS capabilities and system-level resources such as the Bluetooth debug menu, environment variable editors, and curated StackExchange threads about terminal tools.
+  </Accordion>
+</AccordionGroup>
+
+## How to find a good app
+
+<Steps>
+  <Step title="Identify your category">
+    Use the sidebar to navigate to the relevant section. Broad categories like **Applications** contain subcategories such as Productivity, Developers, Editors, and Utilities. If you are unsure which section applies, start with Utilities — it covers a wide range of system tools.
+  </Step>
+  <Step title="Scan the descriptions">
+    Each entry includes a one-line description of what the app does. Skim these to find tools that match your use case. The descriptions are intentionally brief, so read a few candidates before narrowing down.
+  </Step>
+  <Step title="Check the badges">
+    If budget or transparency matters to you, filter by badge. Look for the freeware icon to find no-cost options, or the open-source icon if you want to inspect or modify the code. Apps with both badges are a good starting point for building a capable setup at no cost.
+  </Step>
+  <Step title="Follow the open-source link">
+    For any app marked open-source, click the icon to visit the repository. Check the README for installation instructions, review recent commit activity to confirm the project is maintained, and look at open issues for known problems before installing.
+  </Step>
+  <Step title="Visit the app's product page">
+    The app name itself is always a link to the product website or App Store listing. Review screenshots, pricing details, and system requirements before committing to a download.
+  </Step>
+</Steps>
+
+## Navigating by sidebar
+
+The sidebar groups pages by topic area. Each group maps to a set of related pages:
+
+- **Get Started** — introduction and this how-to page
+- **Applications** — productivity, developer tools, editors, utilities, and media apps
+- **System & Security** — command-line utilities, macOS system tools, and security software
+- **Setup Guides** — scripts and playbooks for configuring a fresh Mac
+- **Community** — discussion forums and the contributing guide
+
+Click any group header in the sidebar to expand it and see individual pages. Within each page, use your browser's find function (Cmd+F) to search for a specific app name or keyword.
+
+## How to contribute
+
+The list welcomes new entries. If you know a macOS app that meets the quality bar and is not already listed, the process is straightforward:
+
+1. Read the [contribution guidelines](/community/contributing) — they specify formatting requirements, what qualifies for inclusion, and how to submit a pull request.
+2. Check the [open pull requests](https://github.com/iCHAIT/awesome-macOS/pulls?q=is%3Apr+is%3Aopen+label%3A%22needs+endorsement%22) labelled "needs endorsement" — you can help existing submissions get merged by reviewing and endorsing them.
+3. Follow the formatting conventions in the guidelines exactly, including the correct badge syntax for open-source and freeware status.
+
+<Info>
+  All contributions must adhere to the project's Code of Conduct. See the [contributing page](/community/contributing) for the full guidelines before opening a pull request.
+</Info>

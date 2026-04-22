@@ -1,0 +1,62 @@
+---
+title: "Mac Setup Scripts and Ansible Playbooks"
+description: "A guide to automated Mac setup tools — shell scripts, Ansible playbooks, and version-specific gists for macOS 10.9 Mavericks through 10.15 Catalina."
+---
+
+The macOS community has produced a range of setup tools to automate the work of configuring a development machine from scratch. This page covers the most widely referenced shell scripts, the macbook-playbook Ansible approach, and a curated collection of version-specific setup gists for every major macOS release from Mavericks through Catalina.
+
+<Note>
+  Homebrew is a prerequisite for nearly every setup script listed here. Install it first from [brew.sh](https://brew.sh) before running any of these tools. Most scripts will attempt to install Homebrew themselves, but having it in place beforehand avoids potential permission issues.
+</Note>
+
+## Automated setup scripts
+
+<CardGroup cols={2}>
+  <Card title="DevMyMac" icon="laptop-code" href="https://github.com/adamisntdead/DevMyMac">
+    A shell script that automates Mac developer setup. Installs common development tools, configures the shell environment, and gets a new Mac ready for development quickly.
+  </Card>
+  <Card title="laptop by thoughtbot" icon="building" href="https://github.com/thoughtbot/laptop">
+    A shell script maintained by thoughtbot that sets up a macOS machine for web and mobile development. Covers languages, databases, and common developer tools with a focus on Ruby, Node, and Postgres workflows.
+  </Card>
+  <Card title="mac-dev-setup" icon="book-open" href="https://github.com/nicolashery/mac-dev-setup">
+    A detailed, well-documented guide and accompanying scripts for setting up a development environment on a new Mac. Covers Homebrew, Git, Python, Node, and more with clear explanations at each step.
+  </Card>
+  <Card title="macbook-playbook" icon="server" href="https://github.com/mpereira/macbook-playbook">
+    An Ansible playbook to configure a development and desktop environment from a clean macOS install. Idempotent and declarative — safe to run repeatedly as your setup evolves.
+  </Card>
+</CardGroup>
+
+## Version-specific setup gists
+
+Community members have published detailed setup gists for each major macOS release, capturing exactly which tools, settings, and defaults were relevant at the time of each version. These gists are valuable as reference material even when working with newer macOS versions.
+
+<Tip>
+  For modern macOS versions (Ventura, Sonoma, Sequoia), these older gists may not apply directly — some tools have changed names, moved to different package managers, or been superseded. Use them as a reference for what a complete setup looks like rather than running them verbatim.
+</Tip>
+
+<AccordionGroup>
+  <Accordion title="macOS 10.9 Mavericks">
+    Two community-maintained gists cover Mavericks setup:
+
+    - [Setup gist by kevinelliott](https://gist.github.com/kevinelliott/3135044) — A comprehensive bootstrap covering Homebrew, development tools, and system preferences.
+    - [Setup gist by kimmobrunfeldt](https://gist.github.com/kimmobrunfeldt/350f4898d1b82cf10bce) — An alternative Mavericks setup with additional tool coverage.
+  </Accordion>
+  <Accordion title="macOS 10.10 Yosemite">
+    - [Setup gist by kevinelliott](https://gist.github.com/kevinelliott/0726211d17020a6abc1f) — A Yosemite-era setup guide covering Homebrew-based installation of developer tools and system configuration.
+  </Accordion>
+  <Accordion title="macOS 10.11 El Capitan">
+    - [Setup gist by saetia](https://gist.github.com/saetia/1623487) — A detailed El Capitan setup gist covering Homebrew, language runtimes, databases, and macOS system defaults.
+  </Accordion>
+  <Accordion title="macOS 10.12 Sierra">
+    - [Setup gist by kevinelliott](https://gist.github.com/kevinelliott/7a152c556a83b322e0a8cd2df128235c/) — A Sierra setup guide following the same structure as the earlier kevinelliott gists, updated for Sierra-specific changes.
+  </Accordion>
+  <Accordion title="macOS 10.13 High Sierra">
+    - [Setup gist by jimmynotjim](https://gist.github.com/jimmynotjim/7617722) — A High Sierra development environment setup covering package managers, shell configuration, and common developer tools.
+  </Accordion>
+  <Accordion title="macOS 10.14 Mojave">
+    - [Setup gist by kevinelliott](https://gist.github.com/kevinelliott/ab14cfb080cc85e0f8a415b147a0d895) — A Mojave setup gist in the kevinelliott series, accounting for changes introduced in macOS 10.14.
+  </Accordion>
+  <Accordion title="macOS 10.15 Catalina">
+    - [Setup gist by kevinelliott](https://gist.github.com/kevinelliott/7152e00d6567e223902a4775b5a0a0be) — A Catalina setup guide that addresses the transition from bash to zsh as the default shell and other Catalina-specific changes.
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,90 @@
+---
+title: "macOS Security Tools: VPNs, Encryption, and Privacy"
+description: "A curated collection of macOS security tools covering encryption, VPN clients, MAC address spoofing, forensics, and intrusion detection."
+---
+
+macOS provides a solid security baseline, but a well-configured system benefits from additional layers of protection. The tools below cover the most important areas: keeping your identity private, encrypting your data, securing your network connections, and detecting threats before they cause damage.
+
+<Note>
+  Security hygiene is cumulative — no single tool protects you completely. Start with the basics (disk encryption, a VPN, and a firewall), then layer in monitoring and forensics tools as needed.
+</Note>
+
+<Tip>
+  If you are new to macOS security, read the [OS-X-Security-and-Privacy-Guide](https://github.com/drduh/OS-X-Security-and-Privacy-Guide) first. It is a comprehensive, community-maintained reference that walks through hardening every major area of the system before you install any third-party tools.
+</Tip>
+
+## Privacy and anonymity
+
+These tools help conceal or change identifying network attributes, starting with your MAC address.
+
+<CardGroup cols={2}>
+  <Card title="LinkLiar" icon="wifi" href="https://github.com/halo/LinkLiar">
+    A menu bar application written in Swift that helps you spoof the MAC addresses of your Wi-Fi and Ethernet interfaces. Open source and free.
+  </Card>
+  <Card title="macchanger by acrogenesis" icon="shuffle" href="https://acrogenesis.com/macchanger/">
+    Easily change your MAC address from the command line. Open source and free.
+  </Card>
+  <Card title="macchanger by shilch" icon="shuffle" href="https://github.com/shilch/macchanger/">
+    Change or spoof your MAC address with options for random, custom, and restore modes. Open source.
+  </Card>
+  <Card title="OS-X-Security-and-Privacy-Guide" icon="book" href="https://github.com/drduh/OS-X-Security-and-Privacy-Guide">
+    A comprehensive guide to hardening macOS for privacy and security. Covers firewall, FileVault, DNS, browser configuration, and much more. Open source.
+  </Card>
+</CardGroup>
+
+## VPN and network security
+
+Secure your network traffic with a VPN client that fits your setup, from simple GUIs to mesh networking daemons.
+
+<CardGroup cols={2}>
+  <Card title="Shimo" icon="shield" href="https://www.shimovpn.com">
+    A fully-featured VPN client for Mac supporting many VPN protocols including Cisco, OpenVPN, and PPTP, with profile management and auto-connect rules.
+  </Card>
+  <Card title="tinc" icon="network-wired" href="https://www.tinc-vpn.org">
+    Secure mesh VPN software. Nodes connect directly to each other rather than routing everything through a central server, making it resilient and fast. Open source and free.
+  </Card>
+  <Card title="Tunnelblick" icon="lock" href="https://tunnelblick.net">
+    An easy-to-use OpenVPN client with a full GUI. Supports multiple simultaneous configurations and integrates with macOS Keychain. Open source and free.
+  </Card>
+  <Card title="Viscosity" icon="lock" href="https://www.sparklabs.com/viscosity/">
+    A fully-featured OpenVPN client built for enterprise deployment, with a polished interface and advanced connection statistics.
+  </Card>
+</CardGroup>
+
+## Encryption
+
+Protect files at rest, manage GPG keys, and lock your screen without interrupting long-running processes.
+
+<CardGroup cols={2}>
+  <Card title="GPG Suite" icon="key" href="https://gpgtools.org/">
+    A full GPG toolkit for macOS with easy-to-understand GUI applications and a Mail.app plugin for encrypted email. Free.
+  </Card>
+  <Card title="Lockpaw" icon="lock" href="https://getlockpaw.com">
+    Locks the screen while letting background tasks, builds, and AI agents keep running. A native macOS menu bar app. Open source and free.
+  </Card>
+  <Card title="SimpleumSafe" icon="folder-closed" href="https://simpleum.com/">
+    Encrypt, organize, and sync files across macOS and iOS. Designed for secure file storage with a clean interface.
+  </Card>
+  <Card title="VeraCrypt" icon="hard-drive" href="https://veracrypt.codeplex.com/">
+    Free and open source disk encryption software. Create encrypted volumes or encrypt entire drives. Open source and free.
+  </Card>
+</CardGroup>
+
+## Monitoring and forensics
+
+Detect intrusions, audit your security posture, and collect forensic evidence when something goes wrong.
+
+<CardGroup cols={2}>
+  <Card title="MIDAS" icon="magnifying-glass" href="https://github.com/etsy/MIDAS">
+    Intrusion Detection Analysis System developed at Etsy. Monitors macOS for signs of compromise. Open source.
+  </Card>
+  <Card title="OSXCollector" icon="database" href="https://github.com/Yelp/osxcollector">
+    A forensic evidence collection and analysis toolkit for macOS developed at Yelp. Collects data from key system locations for offline investigation. Open source and free.
+  </Card>
+  <Card title="Pareto Security" icon="clipboard-check" href="https://paretosecurity.app/">
+    A menu bar app that automatically audits your Mac for basic security hygiene — checking FileVault, firewall, screen lock, and more. Open source.
+  </Card>
+  <Card title="santa" icon="list-check" href="https://github.com/google/santa">
+    A binary whitelisting and blacklisting system for macOS developed at Google. Controls which executables are allowed to run on a machine. Open source and free.
+  </Card>
+</CardGroup>

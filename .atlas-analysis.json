@@ -1,0 +1,89 @@
+{
+  "projectType": "general",
+  "projectName": "Awesome macOS",
+  "projectDescription": "A curated list of awesome applications, software, tools, and resources for macOS users and developers.",
+  "theme": "palm",
+  "primaryColor": "#0071E3",
+  "lightColor": "#E8F1FB",
+  "darkColor": "#003D7A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Browse",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "how-to-use"]
+          },
+          {
+            "group": "Applications",
+            "pages": [
+              "applications/productivity",
+              "applications/developers",
+              "applications/editors",
+              "applications/utilities",
+              "applications/media"
+            ]
+          },
+          {
+            "group": "System & Security",
+            "pages": [
+              "system/command-line-utilities",
+              "system/macos-utilities",
+              "system/security"
+            ]
+          },
+          {
+            "group": "Setup Guides",
+            "pages": [
+              "setup/overview",
+              "setup/scripts-and-playbooks"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "community/discussion-forums",
+              "community/contributing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Curated list of 200+ macOS applications across 18+ categories",
+    "Covers productivity, developer tools, editors, utilities, games, and more",
+    "Highlights open-source and free software with clear icons",
+    "Command-line utilities and built-in macOS tools",
+    "Security tools including VPNs, encryption, and intrusion detection",
+    "Mac setup scripts and Ansible playbooks for multiple macOS versions",
+    "Community discussion forums and Reddit communities",
+    "Regularly maintained and accepting contributions"
+  ],
+  "publicApiSurface": [
+    "Applications/Audio",
+    "Applications/Backup",
+    "Applications/Chat Clients",
+    "Applications/Data Recovery",
+    "Applications/Developers",
+    "Applications/E-Book Utilities",
+    "Applications/Editors",
+    "Applications/Email Utilities",
+    "Applications/Finder",
+    "Applications/Games",
+    "Applications/Graphics",
+    "Applications/News Readers",
+    "Applications/Productivity",
+    "Applications/Sharing Files",
+    "Applications/Terminal",
+    "Applications/Utilities",
+    "Applications/Video",
+    "Applications/Window Management",
+    "Command Line Utilities",
+    "macOS Utilities",
+    "Setup Guides",
+    "Security",
+    "Discussion Forums"
+  ]
+}

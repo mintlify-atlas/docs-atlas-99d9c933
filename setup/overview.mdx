@@ -1,0 +1,57 @@
+---
+title: "Setting Up a New Mac from Scratch"
+description: "Learn how to automate your Mac setup using shell scripts or Ansible playbooks, and find the right approach for your development environment."
+---
+
+Getting a new Mac ready for development can take hours if done manually — installing Homebrew, configuring your shell, pulling down dotfiles, and installing dozens of tools one by one. Automated setup scripts and playbooks solve this by codifying your entire environment so you can reproduce it in minutes on any machine.
+
+<CardGroup cols={2}>
+  <Card title="Shell Scripts & Setup Gists" icon="scroll" href="/setup/scripts-and-playbooks">
+    Explore DevMyMac, laptop by thoughtbot, mac-dev-setup, and version-specific setup gists for every macOS release from Mavericks to Catalina.
+  </Card>
+  <Card title="Homebrew" icon="beer-mug-empty" href="https://brew.sh">
+    The missing package manager for macOS. Nearly every setup script depends on Homebrew as its foundation for installing command-line tools and GUI apps.
+  </Card>
+  <Card title="Community Contributing" icon="code-pull-request" href="/community/contributing">
+    Know a setup script or tool that belongs here? Follow the contribution guidelines to suggest additions to the list.
+  </Card>
+</CardGroup>
+
+## Two main approaches
+
+Mac setup automation generally falls into two camps: **shell scripts** and **Ansible playbooks**. Each has trade-offs worth understanding before you commit to one.
+
+Shell scripts — like DevMyMac, laptop by thoughtbot, and mac-dev-setup — are simpler to read, modify, and run. They execute sequentially, call Homebrew, and configure preferences. They are a good fit for individual developers who want a quick, readable bootstrap script they can tweak by hand.
+
+Ansible playbooks — like macbook-playbook — are more structured and declarative. Ansible tracks state, so running the playbook multiple times is idempotent: it only makes changes that are needed. This approach scales better for teams and for machines that need to stay in sync over time.
+
+| | Shell scripts | Ansible playbooks |
+|---|---|---|
+| Complexity | Low | Medium |
+| Idempotent | No (usually) | Yes |
+| Best for | Solo developers | Teams, repeatable environments |
+| Prerequisites | bash | Ansible, Python |
+
+## General approach to setting up a new Mac
+
+<Steps>
+  <Step title="Install Homebrew first">
+    Nearly every setup script depends on Homebrew. Install it before anything else by running the one-liner from [brew.sh](https://brew.sh). This also installs the Xcode Command Line Tools, which provides Git and other compiler tooling.
+  </Step>
+  <Step title="Choose a setup method">
+    Decide between a shell script (simpler, easier to read and modify) and an Ansible playbook (idempotent, better for teams). Review the options on the [Scripts and Playbooks](/setup/scripts-and-playbooks) page before committing.
+  </Step>
+  <Step title="Fork or clone a starter script">
+    Rather than writing from scratch, fork one of the community scripts — DevMyMac, laptop, or mac-dev-setup — and customize it to your needs. Remove tools you don't use and add packages specific to your workflow.
+  </Step>
+  <Step title="Run the script and verify">
+    Execute your setup script in a fresh terminal session. Review any errors carefully; most failures relate to permissions or network connectivity. Re-run after fixing issues — well-written scripts are safe to run more than once.
+  </Step>
+  <Step title="Commit your configuration">
+    Store your customized script (and any dotfiles it references) in a version-controlled repository. This makes it easy to update your setup as your tooling evolves and to share it with collaborators.
+  </Step>
+</Steps>
+
+<Tip>
+  Version-specific setup gists for macOS Mavericks through Catalina document exactly which tools and defaults were relevant at each release. Even on newer macOS versions, they are useful references for understanding what a complete setup looks like.
+</Tip>

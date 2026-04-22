@@ -1,0 +1,64 @@
+---
+title: "How to Contribute to the Awesome macOS List"
+description: "Learn how to submit new apps and improvements to the awesome-macOS list, including formatting rules, quality standards, and PR requirements."
+---
+
+Contributions to awesome-macOS are welcome. Before submitting, read the guidelines below carefully — pull requests that skip these steps may be closed without review. The list aims to stay high quality, so every addition goes through a short checklist to make sure it belongs.
+
+<Tip>
+Before opening a new pull request, check the [PRs that need endorsement](https://github.com/iCHAIT/awesome-macOS/pulls?q=is%3Apr+is%3Aopen+label%3A%22needs+endorsement%22). Adding a review or comment on an existing PR is often more valuable than opening a duplicate.
+</Tip>
+
+## What makes a good addition
+
+Not every app belongs on the list. Keep the following standards in mind before submitting:
+
+- The application must be macOS-native or macOS-first. **No Electron apps.**
+- No AI prompt wrappers or software whose main purpose is interfacing with generative tools like LLMs, chatbots, or code generation APIs. Leveraging local, specialised ML models as part of a larger process is fine.
+- Commercial applications must offer a free trial so maintainers can validate inclusion. Free trials bundled in services like SetApp do not count.
+- One pull request per suggestion — do not batch multiple apps in one PR.
+- Search existing suggestions and open PRs before submitting to avoid duplicates.
+
+## Entry format
+
+Each entry follows a consistent markdown format. The primary link points to the application's website (or source code if no website exists).
+
+- **Open-source apps** must include the OSS icon linking to the source repository.
+- **Free apps** (no cost whatsoever) must include the Freeware icon.
+
+Example entry structure:
+
+```markdown
+- [App Name](https://app-website.com) - Short description ending with a period. [![Open-Source Software][OSS Icon]](https://github.com/org/repo) ![Freeware][Freeware Icon]
+```
+
+Additional formatting rules:
+
+- Titles use title case.
+- Descriptions are short, simple, and end with a full stop.
+- Entries within a category are listed alphabetically by title.
+- Do not include referrer query strings or tracking parameters in URLs.
+
+## Submission process
+
+<Steps>
+  <Step title="Search for duplicates">
+    Search the existing list and open pull requests to confirm your suggestion has not already been submitted. Duplicate submissions are closed without merge.
+  </Step>
+  <Step title="Prepare your entry">
+    Write a short description in title-cased format with a period at the end. Add the OSS icon if the app is open source, and the Freeware icon if it costs nothing. Verify your spelling and grammar — maintainers can help if English is not your first language.
+  </Step>
+  <Step title="Add your entry in alphabetical order">
+    Insert the entry into the correct category in alphabetical order by application name. If you believe a new category is needed, you can propose it — ask the maintainers if unsure.
+  </Step>
+  <Step title="Open a pull request">
+    Open one pull request per application. Fill out the PR description template completely. A title and description that are vague or self-evident (for example, "It's a useful app") will result in the PR being closed. Make sure your text editor strips trailing whitespace.
+  </Step>
+  <Step title="Respond to feedback">
+    Be prepared for feedback and requests for changes. Maintainers may ask for clarification or decline the submission. Keep an open mind and do not feel entitled to inclusion.
+  </Step>
+</Steps>
+
+## Code of conduct
+
+All contributors are expected to follow the project's [Code of Conduct](https://github.com/iCHAIT/awesome-macOS/blob/master/.github/CODE_OF_CONDUCT.md). Respectful, constructive participation keeps the project welcoming for everyone.
